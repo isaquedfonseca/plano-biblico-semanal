@@ -1,0 +1,16 @@
+{
+  "weeks": [
+    {
+      "weekStart": "2028-01-03",
+      "book": "Mateus",
+      "startChapter": 1,
+      "endChapter": 2
+    },
+    {
+      "weekStart": "2028-01-10",
+      "book": "Mateus",
+      "startChapter": 3,
+      "endChapter": 4
+    }
+  ]
+}
